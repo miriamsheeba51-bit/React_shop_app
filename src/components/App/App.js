@@ -1,8 +1,8 @@
-
 import './App.css';
-import Product from "../Products/Product";
+import Product from '../Products/Product';
+
 function App() {
-  return <Product />
+  return <Product />;
 }
 
 export default App;
